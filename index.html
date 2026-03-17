@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Multilingual Translator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="app">
+
+<button id="darkModeToggle" class="dark-btn"> Dark Mode</button>
+
+<h2>Multilingual Translator</h2>
+
+<div class="translator-box">
+
+<div class="top-controls">
+
+<select id="sourceLang">
+<option value="auto">Detect Language</option>
+<option value="en" selected>English</option>
+<option value="fr">French</option>
+</select>
+
+<button id="swap">⇄</button>
+
+<select id="targetLang">
+<option value="fr" selected>French</option>
+<option value="en">English</option>
+</select>
+
+</div>
+
+<div class="text-sections">
+
+<div class="input-section">
+
+<div class="detect-label" id="detectLabel">Detect Language</div>
+
+<textarea id="inputText" maxlength="500">Hello, how are you</textarea>
+
+<p id="charCount">17 / 500</p>
+
+<div class="icons">
+<button id="listenInput">🔊</button>
+<button id="copyInput">📋</button>
+</div>
+
+</div>
+
+<div class="output-section">
+
+<div class="detect-label" id="targetLabel">French</div>
+
+<textarea id="outputText" readonly></textarea>
+
+<div class="icons">
+<button id="listenOutput">🔊</button>
+<button id="copyOutput">📋</button>
+</div>
+
+</div>
+
+</div>
+
+<button id="translateBtn" class="translate">Translate</button>
+
+<p id="loading">Translating...</p>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
